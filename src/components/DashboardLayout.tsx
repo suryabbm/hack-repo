@@ -1,5 +1,5 @@
 import React from 'react';
-import { Car, BarChart3, Image, User, MessageSquare, History, Settings } from 'lucide-react';
+import { Car, BarChart3, Image, User, MessageSquare, History, Settings, CreditCard } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import {
   Sidebar,
@@ -22,6 +22,7 @@ const sidebarItems = [
   { title: "Profile", url: "/profile", icon: User },
   { title: "History", url: "/history", icon: History },
   { title: "Chat", url: "/chat", icon: MessageSquare },
+  { title: "Pricing", url: "/pricing", icon: CreditCard },
   { title: "Settings", url: "/settings", icon: Settings },
 ];
 
