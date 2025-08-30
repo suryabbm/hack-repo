@@ -1,6 +1,6 @@
 import React from 'react';
 import StatsOverview from '@/components/StatsOverview';
-import UsageChart3D from '@/components/UsageChart3D';
+import UsageChart from '@/components/UsageChart';
 import CarGallery from '@/components/CarGallery';
 import UserProfile from '@/components/UserProfile';
 import HistoryFeed from '@/components/HistoryFeed';
@@ -15,9 +15,9 @@ export default function Dashboard() {
       
       {/* Main Content Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        {/* 3D Chart - Takes 2 columns on large screens */}
+        {/* Usage Chart - Takes 2 columns on large screens */}
         <div className="lg:col-span-2">
-          <UsageChart3D />
+          <UsageChart />
         </div>
         
         {/* New Info Input */}
