@@ -1,67 +1,67 @@
 import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { History, MapPin, Clock, Fuel, AlertTriangle, CheckCircle } from 'lucide-react';
+import { History, CarFront, Clock, CheckCircle } from 'lucide-react';
 
 const historyItems = [
   {
     id: 1,
     type: 'trip',
-    title: 'Downtown to Airport',
+    title: 'Tesla Model Y',
     time: '2 hours ago',
-    details: '23.4 miles • 45 minutes • 32.1 MPG',
-    icon: MapPin,
-    status: 'completed',
+    details: '2003.4 miles • 2015 minutes',
+    icon: CarFront,
+    status: 'available',
     color: 'text-success'
   },
   {
     id: 2,
     type: 'maintenance',
-    title: 'Oil Change Reminder',
+    title: 'Toyota Camry',
     time: '1 day ago',
-    details: 'Next service due in 2,500 miles',
-    icon: AlertTriangle,
-    status: 'pending',
+    details: '12987 miles • 2015 minutes • 32.1 MPG',
+    icon: CarFront,
+    status: 'available',
     color: 'text-warning'
   },
   {
     id: 3,
     type: 'trip',
-    title: 'Morning Commute',
+    title: 'Honda Civic',
     time: '1 day ago',
-    details: '18.7 miles • 38 minutes • 28.9 MPG',
-    icon: MapPin,
-    status: 'completed',
+    details: '88730 miles • 2015 minutes • 32.1 MPG',
+    icon: CarFront,
+    status: 'available',
     color: 'text-success'
   },
   {
     id: 4,
     type: 'fuel',
-    title: 'Fuel Efficiency Alert',
+    title: 'Mazda 3',
     time: '2 days ago',
-    details: 'Above average efficiency this week!',
-    icon: Fuel,
-    status: 'info',
+    details: '98992 miles • 2015 minutes • 32.1 MPG',
+    icon: CarFront,
+    status: 'available',
     color: 'text-primary'
   },
   {
     id: 5,
     type: 'maintenance',
-    title: 'Tire Pressure Check',
+    title: 'Audi A4',
     time: '3 days ago',
-    details: 'All tires properly inflated',
-    icon: CheckCircle,
-    status: 'completed',
+    details: '5449.2 miles • 2015 minutes • 32.1 MPG',
+    icon: CarFront,
+    status: 'available',
     color: 'text-success'
   },
   {
     id: 6,
     type: 'trip',
-    title: 'Weekend Road Trip',
+    title: 'Ford Mustang Mach-E',
     time: '4 days ago',
-    details: '142.8 miles • 2h 45m • 31.2 MPG',
-    icon: MapPin,
-    status: 'completed',
+    details: '32001.4 miles • 2015 minutes • 32.1 MPG',
+    icon: CarFront,
+    status: 'unavailable',
     color: 'text-success'
   }
 ];
@@ -81,7 +81,7 @@ export default function HistoryFeed() {
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
           <History className="h-5 w-5 text-primary" />
-          <span className="gradient-text">Activity History</span>
+          <span className="gradient-text">Results History</span>
         </CardTitle>
       </CardHeader>
       <CardContent>

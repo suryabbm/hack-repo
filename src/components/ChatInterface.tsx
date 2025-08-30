@@ -61,7 +61,8 @@ export default function ChatInterface() {
   };
 
   return (
-    <Card className="automotive-card h-full flex flex-col">
+    <>
+    <Card className="automotive-card h-full flex flex-col" style={{height:"calc(100vh - 124px)",overflowY:"scroll"}}>
       <CardHeader>
         <CardTitle className="flex items-center gap-2">
           <MessageSquare className="h-5 w-5 text-primary" />
@@ -69,7 +70,7 @@ export default function ChatInterface() {
         </CardTitle>
       </CardHeader>
       <CardContent className="flex-1 flex flex-col">
-        <div className="flex-1 space-y-4 mb-4 max-h-96 overflow-y-auto">
+        <div className="flex-1 space-y-4 mb-4 overflow-y-auto">
           {messages.map((message) => (
             <div
               key={message.id}
@@ -133,7 +134,7 @@ export default function ChatInterface() {
           )}
         </div>
         
-        <div className="flex gap-2">
+        <div className="flex gap-2" style={{position:"sticky",height:84,width:"calc(100% + 16px)",bottom:0, backgroundColor:"white",paddingTop:16}}>
           <Input
             placeholder="Ask about cars, dealers, or prices..."
             value={inputText}
@@ -147,5 +148,6 @@ export default function ChatInterface() {
         </div>
       </CardContent>
     </Card>
+    </>
   );
 }

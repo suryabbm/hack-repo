@@ -1,7 +1,7 @@
 import React from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Car, Fuel, MapPin, Clock, TrendingUp, AlertTriangle } from 'lucide-react';
+import { Car, Fuel, MapPin,DollarSign , TrendingUp, AlertTriangle } from 'lucide-react';
 
 const stats = [
   {
@@ -21,10 +21,10 @@ const stats = [
     color: "text-success"
   },
   {
-    title: "Drive Time",
-    value: "145.2 hrs",
+    title: "Monthly Cost",
+    value: "$909",
     change: "+8.3%",
-    icon: Clock,
+    icon: DollarSign,
     trend: "up",
     color: "text-accent"
   },

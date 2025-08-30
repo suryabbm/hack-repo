@@ -21,8 +21,8 @@ export default function Dashboard() {
         </div>
         
         {/* New Info Input */}
-        <div className="lg:col-span-1">
-          <NewInfoInput />
+        <div className="lg:col-span-1" style={{height:480,overflowY:'scroll'}}>
+       <HistoryFeed />
         </div>
       </div>
       
@@ -38,10 +38,8 @@ export default function Dashboard() {
       {/* Third Row */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* History Feed */}
-        <HistoryFeed />
+           <NewInfoInput />
         
-        {/* Chat Interface */}
-        <ChatInterface />
       </div>
     </div>
   );
